@@ -1,0 +1,47 @@
+{
+  "name": "dsh-hands-off",
+  "version": "1.0.0",
+  "description": "Hands-off permission preset for DeepSeek Harness: work freely inside the workspace with zero approval prompts, and fail loudly outside it.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "ds",
+    "deepseek-harness",
+    "dsh-plugin",
+    "permission",
+    "approval",
+    "sandbox",
+    "autonomy"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guanyihan-pixel/dsh-hands-off.git"
+  },
+  "homepage": "https://github.com/guanyihan-pixel/dsh-hands-off#readme",
+  "bugs": {
+    "url": "https://github.com/guanyihan-pixel/dsh-hands-off/issues"
+  }
+}
