@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hands-off",
+    "description": "Adds a hands-off permission preset: work inside the workspace without approval prompts, and fail immediately outside it.",
+    "detail": "docs/DETAIL.md"
+  }
+}

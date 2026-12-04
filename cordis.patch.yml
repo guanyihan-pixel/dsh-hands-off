@@ -1,0 +1,26 @@
+# Hands-off permission preset.
+#
+# The Permissions picker is rendered from the process catalog of
+# @deepseek-ai/dsh-permission-presets, so adding a selectable entry means
+# overriding that row's `presets` table. The override replaces the complete
+# config, therefore all shipped entries are restated verbatim; the shipped
+# client locale still localizes the three known ids, while `hands-off` carries
+# its own Host-provided label and description.
+- id: permission
+  name: '@deepseek-ai/dsh-permission-presets'
+  config:
+    presets:
+      read-only:
+        sandbox: read-only
+        approval: ask
+      workspace-write:
+        sandbox: workspace-write
+        approval: ask
+      danger-full-access:
+        sandbox: danger-full-access
+        approval: never
+      hands-off:
+        sandbox: workspace-write
+        approval: never
+        name: 静默自主
+        description: 工作区内直接改文件、跑命令，不再弹批准请求；越界操作立刻失败，而不是停下来等你点允许。
