@@ -57,7 +57,7 @@ Poor fit:
 ## Install
 
 ```bash
-dsh plugin --profile <profile> add dsh-hands-off
+dsh plugin --profile <profile> add github:guanyihan-pixel/dsh-hands-off
 ```
 
 Or look for **dsh-hands-off** in the plugin market once the listing is live.

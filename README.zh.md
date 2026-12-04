@@ -57,10 +57,10 @@
 ## 安装
 
 ```bash
-dsh plugin --profile <profile> add dsh-hands-off
+dsh plugin --profile <profile> add github:guanyihan-pixel/dsh-hands-off
 ```
 
-或在插件市场里搜「dsh-hands-off」安装（收录后可直接装）。
+或在插件市场里搜「静默自主 / dsh-hands-off」安装（收录后可直接从市场装）。
 
 ## 用法
 
